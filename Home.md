@@ -6,31 +6,31 @@ https://docs.google.com/document/d/1owJoPP2kwWf_rbenurwSZHhm54y0_eiXLNK1Svbxn6k/
 
 Propozycja struktury mapy:
 
-`Board : Tile {`
- `List<Tile> childTiles; // `
+`Board : Tile {
+ List<Tile> childTiles; // 
 
- `addTile(Tile tile) {`
-  `childTiles.add(tile);`
- `}`
+ addTile(Tile tile) {
+  childTiles.add(tile);
+ }
 
- `addBoard(Board board) {`
-  `childTiles.add(board);`
- `}`
+ addBoard(Board board) {
+  childTiles.add(board);
+ }
 
- `draw(Canvas canvas) {`
-  `super.draw(canvas);`
-  `for(Tile tile : childTiles) {`
-   `tile.draw(canvas);`
-  `}`
- `}`
-`}`
+ draw(Canvas canvas) {
+  super.draw(canvas);
+  for(Tile tile : childTiles) {
+   tile.draw(canvas);
+  }
+ }
+}
 
-`Tile { `
- `protected int width, height;`
- `protected int posX, posY;`
- `private Image image;`
+Tile { 
+ protected int width, height;
+ protected int posX, posY;
+ private Image image;
 
- `draw(Canvas canvas) {`
-  `canvas.draw(image, posX, posY);`
- `}`
-`}`
+ draw(Canvas canvas) {
+  canvas.draw(image, posX, posY);
+ }
+}`
