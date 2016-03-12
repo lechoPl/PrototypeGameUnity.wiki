@@ -3,3 +3,6 @@ Table: http://celebes.co/wp-content/uploads/2016/02/pin-wood-table-top-texture-o
 Bell: http://feelgrafix.com/data_images/out/28/977926-bell.jpg
 
 Dice: http://cliparts.co/cliparts/kcM/8np/kcM8npncj.jpg
+
+
+UI concept: http://i-cdn.phonearena.com/images/articles/107111-image/side2.jpg
